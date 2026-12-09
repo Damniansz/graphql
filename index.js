@@ -5,7 +5,7 @@ import { randomUUID } from 'crypto';
 let productos = [
     {
         id: randomUUID(),
-        nombre: 'Laptop',
+        nombre: 'Laptop HP',
         precio: 1000,
         stock: 10
     },
